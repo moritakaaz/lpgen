@@ -1,0 +1,11 @@
+# Runtime files created next to generator.php
+config.php
+output/
+
+# Build artifacts
+dist/
+*.zip
+
+# Local test rigs and caches
+.tmp/
+*.log

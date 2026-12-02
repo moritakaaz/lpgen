@@ -1,0 +1,27 @@
+{
+  "cli": "0.7.0",
+  "methodology": "0.7.0",
+  "template": "0.7.0",
+  "project": "lpgen",
+  "agent": "generic",
+  "files": {
+    "README.md": "61335933bea9",
+    "TASKS.md": "648848a7b39b",
+    "docs/ARCHITECTURE.md": "27e4ac3bc508",
+    "docs/PRD.md": "2fa60170cc5d",
+    "specs/_template.md": "51a62fc16b00",
+    "specs/index.md": "37a3d7fcb172"
+  },
+  "rootFiles": {
+    "AGENTS.md": "0b7b5daa7990"
+  },
+  "minimal": true,
+  "discovery": {
+    "mode": "brownfield",
+    "stacks": [],
+    "manifests": [],
+    "monorepo": false,
+    "dependencies": [],
+    "mcpServers": []
+  }
+}
