@@ -13,6 +13,10 @@ A single-file PHP landing page generator that runs on your website. Build landin
 - Auto-generate into hidden storage, with CMS presets for WordPress, Joomla, Drupal, Laravel, Magento, and other PHP CMS
 - Backup export when you need files elsewhere: ZIP download, output folder, single-page HTML download and copy
 
+## Download
+
+Grab the ready-to-upload package from the [latest release](https://github.com/moritakaaz/lpgen/releases/latest). Unzip it and upload the `lpgen` folder to your website.
+
 ## Quick start
 
 1. Upload the `lpgen` folder one level below your document root, for example `public_html/lpgen`.
