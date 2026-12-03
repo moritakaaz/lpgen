@@ -8,23 +8,30 @@ Aturan:
 2. Slug ditulis huruf kecil dengan tanda hubung, tanpa spasi.
 3. Satu halaman untuk satu maksud pencarian. Kata kunci utama dipakai wajar di slug, title, meta, h1, dan awal description.
 4. Title maksimal sekitar 60 karakter. Meta description satu sampai dua kalimat.
-5. Semua URL harus absolut dan diawali https://.
+5. URL gambar dan canonical harus absolut https://. URL tombol boleh berupa path seperti /login yang digabung ke money_domain. URL Daftar pilihan harus URL lengkap diawali https://.
 6. Gambar memakai URL absolut. Banner hero, banner popup, dan gambar sorotan memakai gambar persegi 1080 x 1080.
 7. FAQ dan ulasan harus sesuai isi halaman yang terlihat. Jangan menulis klaim yang tidak dapat dibuktikan.
 8. Bagian yang tidak dipakai boleh dikosongkan barisnya, tetapi judul bagiannya tetap ditulis.
 9. Untuk menambah halaman, salin blok "## Halaman:" beserta seluruh bagiannya.
 10. Frasa pada bagian Array adalah daftar kata kunci calon halaman baru, satu frasa per baris.
+11. Bagian Daftar Pilihan berisi kartu tautan keluar ke URL tujuan lain. Format tiap baris: Nama | URL tujuan lengkap | Tag | Keterangan | URL gambar persegi. URL tujuan wajib diawali https://. Gambar boleh dikosongkan.
+12. Field bot_title dan bot_h1 serta bagian Intro Bot, Artikel Bot, dan Penutup Bot adalah tulisan khusus file bot. Kosongkan bila file bot cukup memakai teks manusia. Tulisan bot boleh beda kata dan gaya, tetapi fakta, angka, dan tautan harus sama dengan halaman manusia. Judul bot dan H1 bot harus memuat brand atau kata kunci halaman. Artikel Bot ditulis dengan subjudul #### dan paragraf biasa, minimal 200 karakter dan setidaknya 40 persen dari artikel manusia.
 -->
+money_domain: https://tujuan.example
 domain: https://domain-anda.id
 template: emas
 amp: ya
 mobile_amp: ya
+fx: ya
+bot_parity: fleksibel
 
 ## Halaman: slug-halaman-pertama
 brand: Nama Brand Anda
 title: Judul halaman maksimal sekitar 60 karakter
 meta: Meta description satu sampai dua kalimat yang merangkum isi halaman.
 h1: Judul utama yang terlihat di halaman
+bot_title: Nama Brand Anda - Ringkasan Judul Halaman untuk Pembaca
+bot_h1: Judul Utama Nama Brand Anda
 subtitle: Subjudul singkat di bawah judul utama
 description: Paragraf pembuka halaman. Tulis dua sampai empat kalimat yang menjelaskan isi halaman dan langkah berikutnya untuk pengunjung.
 keyword: kata kunci utama halaman
@@ -35,7 +42,10 @@ button2_text: DAFTAR
 button2_url: https://domain-anda.id/daftar
 canonical: auto
 popup: ya
+popup_desc: [Teks deskripsi di bawah judul popup. Kosongkan untuk memakai subtitle.]
 image_logo: https://domain-anda.id/gambar/logo.png
+image_guidelines: https://domain-anda.id/gambar/guidelines.png
+image_provider: https://domain-anda.id/gambar/provider.png
 image_hero: https://domain-anda.id/gambar/banner-utama.jpg
 image_hero_alt: Teks alt banner utama
 image_popup: https://domain-anda.id/gambar/banner-popup.jpg
@@ -75,6 +85,20 @@ Paragraf artikel kedua. Lanjutkan penjelasan dengan contoh nyata dan tutup denga
 #### Judul bagian artikel ketiga
 Paragraf artikel ketiga. Ringkas poin terpenting dan arahkan pengunjung ke tombol atau halaman terkait.
 
+### Intro Bot
+Paragraf pembuka khusus file bot. Sampaikan isi halaman dan langkah berikutnya untuk pengunjung dengan kalimat yang ringkas dan jelas.
+
+### Artikel Bot
+#### Penjelasan Awal untuk Pembaca
+Tulis ulang penjelasan artikel manusia dengan kata sendiri. Bantu pengunjung memahami topik halaman ini sejak awal, dengan fakta yang sama persis seperti artikel manusia.
+#### Contoh dan Arahan Berikutnya
+Lanjutkan dengan contoh nyata yang sama seperti artikel manusia, lalu tutup dengan arahan yang jelas menuju tombol atau halaman terkait.
+#### Ringkasan Poin Penting
+Ringkas poin terpenting dari artikel manusia tanpa menambah angka atau tautan baru, lalu arahkan pengunjung ke langkah berikutnya.
+
+### Penutup Bot
+Terima kasih sudah membaca ringkasan halaman ini. Lanjutkan ke tombol utama bila Anda siap memulai langkah berikutnya.
+
 ### FAQ
 - Pertanyaan pertama yang sering diajukan? | Jawaban pertama yang singkat dan jelas.
 - Pertanyaan kedua yang sering diajukan? | Jawaban kedua yang singkat dan jelas.
@@ -111,6 +135,9 @@ Paragraf artikel ketiga. Ringkas poin terpenting dan arahkan pengunjung ke tombo
 - Label popup dua: Nilai popup dua
 - Label popup tiga: Nilai popup tiga
 - Label popup empat: Nilai popup empat
+
+### Daftar Pilihan
+- Nama pilihan | https://domain-tujuan.com/path-tujuan | Tag singkat | Keterangan singkat | https://contoh.id/gambar-persegi.webp
 
 ### Tautan Terkait
 - teks tautan ke halaman lain | https://domain-anda.id/halaman-lain/

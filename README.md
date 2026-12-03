@@ -4,7 +4,8 @@ A single-file PHP landing page generator that runs on your website. Build landin
 
 ## Features
 
-- Three templates with matching AMP versions and a welcome popup
+- Five templates with matching AMP versions and a welcome popup
+- Moneysite routing: one destination domain for all buttons and a searchable outbound choice list
 - Square-first image slots (1:1) with automatic compression
 - Per-page SEO: target keyword, density meter, canonical editor, internal links
 - Bulk input: Markdown import for AI agents, CSV, datasets, sitemap import, keyword Array

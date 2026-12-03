@@ -1,8 +1,11 @@
 # LP Generator MD
+money_domain: https://example.com
 domain: https://mainseru.id
 template: emas
 amp: ya
 mobile_amp: ya
+fx: ya
+bot_parity: fleksibel
 
 ## Halaman: beranda
 brand: MainSeru
@@ -19,6 +22,7 @@ button2_text: DAFTAR
 button2_url: https://mainseru.id/daftar
 canonical: auto
 popup: ya
+popup_desc: Selamat datang di MainSeru. Pilih game favoritmu dari daftar pilihan dan mulai bermain.
 image_hero: https://mainseru.id/gambar/banner-game-kasual.jpg
 image_hero_alt: Banner utama MainSeru untuk pemain pemula
 image_popup: https://mainseru.id/gambar/popup-event.jpg
@@ -89,6 +93,11 @@ Setiap pekan komunitas mengadakan sesi bermain bersama dan berbagi tips. Jadwaln
 - panduan pemula game kasual | https://mainseru.id/panduan-pemula/
 - jadwal event komunitas | https://mainseru.id/jadwal-event/
 
+### Daftar Pilihan
+- Balap Santai | https://tujuan.example/balap-santai | Balapan | Game balapan kasual contoh. | 
+- Puzzle Warna | https://tujuan.example/puzzle-warna | Puzzle | Game puzzle warna contoh. | 
+- Petualangan Rimba | https://tujuan.example/petualangan-rimba | Petualangan | Game petualangan contoh. |
+
 ## Halaman: panduan-pemula
 brand: MainSeru
 title: Panduan Pemula Game Kasual MainSeru - Mulai dalam Empat Langkah
@@ -138,6 +147,7 @@ Mulailah dari level termudah dan jangan terburu-buru. Perhatikan pola permainan,
 
 ### Tautan Terkait
 - halaman utama MainSeru | https://mainseru.id/beranda/
+
 
 ## Array
 - portal game kasual terbaik

@@ -48,3 +48,6 @@ Catatan
 - Slug LP tidak boleh bentrok dengan halaman CMS yang sudah ada.
 - Daftarkan https://domainkamu/sitemap-lp.xml di Google Search Console.
 - CMS hosted tanpa akses server seperti Wix tidak bisa dipasangi.
+
+Domain tujuan dan Daftar Pilihan
+Domain dasar adalah alamat web ini (canonical dan sitemap). Domain tujuan adalah alamat web akhir tempat tombol dan kartu Daftar pilihan mengarah. Isi path seperti /login pada tombol atau pilihan, dan generator menggabungkannya ke domain tujuan. URL lengkap dipakai apa adanya.

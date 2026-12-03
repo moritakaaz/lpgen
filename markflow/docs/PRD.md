@@ -23,7 +23,7 @@ LP Generator helps a small team publish many landing pages without hand-writing 
 ## Features
 
 - One-screen workspace with page list, live preview, and tabbed inspector.
-- Three landing page templates with matching AMP versions and a welcome popup.
+- Five landing page templates with matching AMP versions and a welcome popup.
 - Square-first image slots with in-browser compression.
 - Per-page SEO tools. Target keyword, density meter, canonical editor, internal links.
 - Bulk input. Markdown import for AI agents, CSV samples, five-file datasets, sitemap import, and an Array tab for keyword phrase lists.

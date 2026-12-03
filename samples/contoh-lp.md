@@ -1,14 +1,20 @@
 # LP Generator MD
+money_domain: https://example.com
 domain: https://brandkamu.id
 template: emas
 amp: ya
 mobile_amp: ya
+fx: ya
+bot_parity: fleksibel
 
 ## Halaman: beranda
 brand: Brand Kamu
+copyright: © 2026 Brand Kamu. Semua hak dilindungi.
 title: Brand Kamu - Showcase Koleksi Unggulan dan Panduan Pemula
 meta: Brand Kamu menghadirkan showcase koleksi unggulan dan panduan pemula yang mudah diikuti dalam satu halaman.
 h1: Showcase Koleksi Unggulan Brand Kamu
+bot_title: Showcase Koleksi Unggulan Brand Kamu - Ringkasan Halaman
+bot_h1: Koleksi Unggulan dan Panduan Pemula di Brand Kamu
 subtitle: Mulai dalam empat langkah sederhana
 description: Selamat datang di showcase Brand Kamu. Halaman ini berisi sorotan koleksi, tabel informasi, manfaat utama, artikel, pertanyaan umum, dan ulasan contoh. Ganti semua teks ini dengan konten asli Anda, lalu halaman siap diekspor.
 keyword: showcase koleksi unggulan
@@ -19,6 +25,7 @@ button2_text: DAFTAR
 button2_url: https://example.com/daftar
 canonical: auto
 popup: ya
+popup_desc: Selamat datang. Baca ringkasan layanan di bawah ini, lalu tekan tombol untuk mulai.
 image_hero: https://example.com/gambar/showcase-utama.jpg
 image_hero_alt: Showcase koleksi unggulan Brand Kamu
 image_popup: https://example.com/gambar/popup-sambutan.jpg
@@ -45,6 +52,18 @@ image_hl2: https://example.com/gambar/sorotan-3.jpg
 Halaman showcase ini merangkum koleksi unggulan dan panduan pemula dalam satu tempat. Pengunjung dapat membaca ringkasan, membandingkan pilihan, lalu melanjutkan ke langkah berikutnya melalui tombol yang tersedia.
 #### Cara Memulai
 Mulailah dengan membaca tabel informasi, lalu lihat manfaat utama dan pertanyaan umum. Setelah paham, tekan tombol DAFTAR untuk melanjutkan atau LOGIN bila Anda sudah terdaftar.
+
+### Intro Bot
+Selamat datang di showcase Brand Kamu. Di halaman ini Anda menemukan sorotan koleksi, tabel informasi, manfaat utama, artikel, pertanyaan umum, dan ulasan contoh dalam satu tempat.
+
+### Artikel Bot
+#### Ringkasan Showcase Brand Kamu
+Showcase ini mengumpulkan koleksi unggulan dan panduan pemula dalam satu halaman. Anda dapat membaca ringkasannya, membandingkan pilihan yang tersedia, lalu melanjutkan ke langkah berikutnya lewat tombol pada halaman ini.
+#### Langkah Awal yang Disarankan
+Baca tabel informasi terlebih dahulu, kemudian periksa manfaat utama dan pertanyaan umum. Bila sudah paham, tekan tombol DAFTAR untuk melanjutkan, atau LOGIN bila Anda sudah terdaftar sebelumnya.
+
+### Penutup Bot
+Terima kasih sudah membaca ringkasan showcase ini. Gunakan tombol pada halaman ini untuk melanjutkan ke langkah berikutnya.
 
 ### FAQ
 - Bagaimana cara memulai? | Baca panduan pemula di halaman ini, lalu tekan tombol DAFTAR dan ikuti langkah yang ditampilkan.
@@ -77,6 +96,10 @@ Mulailah dengan membaca tabel informasi, lalu lihat manfaat utama dan pertanyaan
 ### Tautan Terkait
 - panduan pemula | https://brandkamu.id/panduan-pemula/
 - koleksi unggulan | https://brandkamu.id/koleksi-unggulan/
+
+### Daftar Pilihan
+- Koleksi Unggulan | https://tujuan.example/koleksi-unggulan | Contoh | Keterangan contoh yang dapat diedit. | 
+- Panduan Pemula | https://tujuan.example/panduan-pemula | Contoh | Keterangan contoh yang dapat diedit. |
 
 ## Halaman: panduan-pemula
 brand: Brand Kamu
@@ -123,6 +146,7 @@ Langkah pertama adalah memahami kebutuhan Anda. Langkah kedua memilih layanan ya
 
 ### Tautan Terkait
 - showcase koleksi unggulan | https://brandkamu.id/beranda/
+
 
 ## Array
 - panduan pemula lengkap
