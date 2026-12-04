@@ -1,6 +1,12 @@
 # LP Generator
 
+[![Tests](https://github.com/moritakaaz/lpgen/actions/workflows/tests.yml/badge.svg)](https://github.com/moritakaaz/lpgen/actions/workflows/tests.yml)
+[![Latest release](https://img.shields.io/github/v/release/moritakaaz/lpgen)](https://github.com/moritakaaz/lpgen/releases/latest)
+[![Built with Markflow](https://img.shields.io/badge/Built%20with-Markflow-2ea44f)](https://github.com/moritakaaz/markflow)
+
 LP Generator is a PHP web app for building landing pages on your own website. You work in a live browser workspace, preview the HTML and AMP versions side by side, and valid pages publish themselves at clean URLs such as `domain.com/your-slug/`.
+
+This repository is built and maintained with [Markflow](https://github.com/moritakaaz/markflow), a structured approach to building software through living documentation. The specs, decisions, and agent workflows live in the `markflow/` folder.
 
 The app ships as one uploadable `lpgen` folder. The workspace lives in `generator.php`, templates and sample data sit next to it, and a companion `sitemap-generator.php` builds sitemaps for existing sites.
 
