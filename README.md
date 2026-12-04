@@ -54,7 +54,7 @@ Download the new release, overwrite `generator.php` and the `templates` folder i
 ## Repository layout
 
 - `generator.php` holds the workspace, the API, and the page builders
-- `sitemap-generator.php` builds a sitemap for an existing site
+- `sitemap-generator.php` builds a sitemap, robots rules, and IndexNow submissions for an existing site, behind the same password as the workspace
 - `templates/` holds the five page templates, their AMP versions, and the bot template
 - `samples/` holds Markdown, CSV, and text samples for bulk input
 - `build/` builds the release package into `dist/lpgen.zip`
