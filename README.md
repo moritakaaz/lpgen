@@ -20,6 +20,7 @@ The app ships as one uploadable `lpgen` folder. The workspace lives in `generato
 - A bot prerender file per page for crawlers and AI bots, guarded by parity checks. Strict mode keeps bot text identical to the human page. Flexible mode allows different wording while facts, numbers, and links stay the same. Generate blocks when bot content drifts from the human page
 - Search engine registration in one place. Verification meta tags and verification files (the HTML file method from Google Search Console, `BingSiteAuth.xml`, and the Yandex, Naver, Baidu, and Pinterest files) are written to the domain root on generate. IndexNow notifies Bing, Yandex, Naver, Seznam, and Yep on every generate. The generated sitemap and robots rules cover every crawler, including DuckDuckBot
 - Bulk input through Markdown files for AI agents, CSV imports, datasets, sitemap import, and the keyword Array tab
+- Brand References in the Array tab. Paste a long list of brand names, pick search intents such as login and daftar, and generate one keyword-targeted page per brand and intent in batches, with an automatic Daftar Brand hub page linking them all
 - A safety scan that blocks spintax, cloaking, hidden links, and fake rating schema before anything publishes
 - A User-Agent test panel that checks what desktop, mobile, search bots, AI bots, and social preview bots receive from your live pages
 - An interactive tour and practice checklist built into the app
