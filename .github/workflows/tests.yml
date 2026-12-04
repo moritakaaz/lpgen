@@ -1,0 +1,33 @@
+name: Tests
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+      - name: Lint PHP files
+        run: |
+          php -l generator.php
+          php -l sitemap-generator.php
+          php -l build/build.php
+      - name: Build package
+        run: php build/build.php
+      - name: Check package contents
+        run: |
+          test -f dist/lpgen.zip
+          unzip -l dist/lpgen.zip | grep -q "lpgen/generator.php"
+          unzip -l dist/lpgen.zip | grep -q "lpgen/sitemap-generator.php"
+          unzip -l dist/lpgen.zip | grep -q "lpgen/templates/template-bot.html"
+      - name: Smoke check generator features
+        run: |
+          php -r '$g = file_get_contents("generator.php"); foreach (["function request_seo", "function indexnow_submit", "function ensure_verify_files", "Paritas Ketat", "Daftarkan ke Search Engine"] as $k) { if (strpos($g, $k) === false) { fwrite(STDERR, "Missing: $k\n"); exit(1); } } echo "Smoke checks passed\n";'
