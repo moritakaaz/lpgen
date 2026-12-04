@@ -6,6 +6,15 @@ amp: ya
 mobile_amp: ya
 fx: ya
 bot_parity: fleksibel
+verify_google: 
+verify_bing: 
+verify_yandex: 
+verify_pinterest: 
+verify_naver: 
+verify_baidu: 
+indexnow_key: 
+indexnow_auto: ya
+verify_file: 
 
 ## Halaman: beranda
 brand: MainSeru

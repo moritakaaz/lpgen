@@ -8,6 +8,7 @@ A single-file PHP landing page generator that runs on your website. Build landin
 - Moneysite routing: one destination domain for all buttons and a searchable outbound choice list
 - Square-first image slots (1:1) with automatic compression
 - Per-page SEO: target keyword, density meter, canonical editor, internal links
+- Search engine registration: verification tags and verification files (the HTML file method from Google Search Console, BingSiteAuth.xml, Yandex, Naver, Baidu, and Pinterest files) written to the domain root on generate, IndexNow submission to Bing, Yandex, Naver, Seznam, and Yep, plus sitemap and robots rules for every crawler including DuckDuckBot
 - Bulk input: Markdown import for AI agents, CSV, datasets, sitemap import, keyword Array
 - Safety scan that blocks spintax, cloaking, hidden links, and fake rating schema
 - Interactive tour and practice checklist built into the app
